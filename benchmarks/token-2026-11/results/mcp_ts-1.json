@@ -1,0 +1,99 @@
+{
+ "duration_api_ms": 14104,
+ "stop_reason": "end_turn",
+ "total_cost_usd": 0.12040970000000001,
+ "usage": {
+  "input_tokens": 20,
+  "cache_creation_input_tokens": 20415,
+  "cache_read_input_tokens": 219697,
+  "output_tokens": 1674,
+  "output_tokens_details": {
+   "thinking_tokens": 90
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 20415,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 500,
+    "cache_read_input_tokens": 31868,
+    "cache_creation_input_tokens": 383,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 383
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 20,
+   "outputTokens": 1674,
+   "cacheReadInputTokens": 219697,
+   "cacheCreationInputTokens": 20415,
+   "webSearchRequests": 0,
+   "costUSD": 0.12040970000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 90,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 20415,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 15,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "## Test results\n\n| # | Check | Result | Observed |\n|---|---|---|---|\n| 1 | Open the login page | **PASS** | The page loaded with the title \"Sign in\". |\n| 2 | Sign in with test@example.com / secret | **PASS** | It redirected to `dashboard.html`. |\n| 3 | Heading is \"Dashboard\" and \"Welcome, Test User\" is shown | **PASS** | Both were present. |\n| 4 | Go to Profile via the navigation | **PASS** | The \"Profile\" link opened `profile.html`. |\n| 5 | Change Phone to 555-0100 and save | **PASS** | The field changed from 555-0199 to 555-0100, and I clicked \"Save changes\". |\n| 6 | Status message reads \"Profile saved. Phone: 555-0100\" | **PASS** | The text matched exactly. |\n| 7 | Screenshot of the final page | **PASS** | Saved as `profile-final.png` in the project directory. |\n| 8 | Close the browser | **PASS** | The browser closed. |\n\nThe one console error on the login page was a 404 for `favicon.ico`, which didn't affect any check. The console also suggested adding an `autocomplete` attribute to the password input.\n\nI wrote no test files; the Playwright MCP tools saved their own snapshot and console logs in `.playwright-mcp/`.\n\n**Summary: 8/8 PASS. Sign-in, navigation to Profile and saving the phone number all worked as expected.**",
+ "ttft_ms": 1219,
+ "type": "result",
+ "duration_ms": 17261,
+ "ttft_stream_ms": 615,
+ "time_to_request_ms": 49,
+ "first_content_frame_ms": 615,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

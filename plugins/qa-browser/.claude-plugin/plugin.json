@@ -1,0 +1,8 @@
+{
+  "name": "qa-browser",
+  "version": "0.1.0",
+  "description": "Browser testing for coding agents: Playwright CLI skill, test-flow skill, and an allowed-hosts guard hook.",
+  "author": { "name": "Yuri Syuganov", "url": "https://modernqacourse.com" },
+  "homepage": "https://github.com/earlyadopter/modernqa-plugins",
+  "license": "Apache-2.0"
+}

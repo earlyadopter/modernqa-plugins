@@ -1,0 +1,35 @@
+{
+  "name": "modernqa",
+  "description": "QA and test-automation plugins for Claude Code, from the Modern QA course (modernqacourse.com). Companion to the book \"Agent Skills for Browser Automation\".",
+  "owner": {
+    "name": "Yuri Syuganov",
+    "url": "https://modernqacourse.com"
+  },
+  "plugins": [
+    {
+      "name": "qa-browser",
+      "source": "./plugins/qa-browser",
+      "description": "Browser testing for coding agents: the Playwright CLI skill, a snapshot-then-refs test-flow skill, and a hook that keeps agents off hosts you haven't allowed.",
+      "category": "testing",
+      "keywords": [
+        "playwright",
+        "qa",
+        "testing",
+        "browser-automation",
+        "e2e"
+      ]
+    },
+    {
+      "name": "qa-browser-mcp",
+      "source": "./plugins/qa-browser-mcp",
+      "description": "Opt-in Playwright MCP server for environments where the agent can't use the Playwright CLI. Pair it with qa-browser for the host guard.",
+      "category": "testing",
+      "keywords": [
+        "playwright",
+        "mcp",
+        "qa",
+        "testing"
+      ]
+    }
+  ]
+}

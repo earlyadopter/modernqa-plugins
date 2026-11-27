@@ -1,0 +1,12 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|mcp__.*playwright.*__browser_navigate|mcp__.*playwright.*__browser_tabs",
+        "hooks": [
+          { "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/guard_hosts.py\"" }
+        ]
+      }
+    ]
+  }
+}

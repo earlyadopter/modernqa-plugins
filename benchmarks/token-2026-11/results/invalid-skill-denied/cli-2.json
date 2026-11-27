@@ -1,0 +1,107 @@
+{
+ "duration_api_ms": 12645,
+ "stop_reason": "end_turn",
+ "total_cost_usd": 0.10474920000000001,
+ "usage": {
+  "input_tokens": 16,
+  "cache_creation_input_tokens": 17460,
+  "cache_read_input_tokens": 201172,
+  "output_tokens": 1476,
+  "output_tokens_details": {
+   "thinking_tokens": 106
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 17460,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 499,
+    "cache_read_input_tokens": 35938,
+    "cache_creation_input_tokens": 574,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 574
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 16,
+   "outputTokens": 1476,
+   "cacheReadInputTokens": 201172,
+   "cacheCreationInputTokens": 17460,
+   "webSearchRequests": 0,
+   "costUSD": 0.10474920000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 106,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 17460,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [
+  {
+   "tool_name": "Skill",
+   "tool_use_id": "toolu_01SizrzfdcGgaKShASNY8Swy",
+   "tool_input": {
+    "skill": "playwright-cli"
+   }
+  }
+ ],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 8,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "| Check | Result |\n|---|---|\n| 1. Open the login page | **PASS**: the page loaded with the title \"Sign in\" |\n| 2. Sign in as test@example.com | **PASS**: it redirected to `dashboard.html` |\n| 3. Heading \"Dashboard\" and text \"Welcome, Test User\" | **PASS**: both were shown |\n| 4. Go to Profile through the navigation | **PASS**: the \"Profile\" link opened `profile.html` |\n| 5. Change Phone to 555-0100 and save | **PASS**: it replaced 555-0199 and I clicked \"Save changes\" |\n| 6. Status message | **PASS**: it reads exactly \"Profile saved. Phone: 555-0100\" |\n| 7. Screenshot of the final page | **PASS**: saved as `profile-final-20261127.png` (full page) |\n| 8. Close the browser | **PASS** |\n\n- **Screenshot name:** a `profile-final.png` was already in the folder, so I used a new name rather than overwrite it.\n- **Console error:** the login page logged a 404 for `/favicon.ico`. It didn't affect any check.\n- **Files:** I wrote no test files. `playwright-cli` saved its usual snapshot and console logs in `.playwright-cli/`.\n\n**Summary: all 8 steps passed; sign-in, navigation and the profile save worked as expected.**",
+ "ttft_ms": 858,
+ "type": "result",
+ "duration_ms": 21086,
+ "ttft_stream_ms": 660,
+ "time_to_request_ms": 88,
+ "first_content_frame_ms": 661,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

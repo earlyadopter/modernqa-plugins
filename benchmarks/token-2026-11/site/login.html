@@ -1,0 +1,6 @@
+<!doctype html><html><head><title>Sign in</title></head><body><header><h1>Acme QA Portal</h1></header>
+<main><form id="f" aria-label="Login"><label>Email address <input id="email" type="email"></label>
+<label>Password <input id="pw" type="password"></label><button type="submit">Sign in</button>
+<a href="#forgot">Forgot password?</a><p id="err" role="alert"></p></form></main>
+<script>document.getElementById('f').onsubmit=e=>{e.preventDefault();
+if(email.value==='test@example.com'&&pw.value==='secret'){location='dashboard.html'}else{err.textContent='Invalid credentials'}}</script></body></html>

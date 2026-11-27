@@ -1,0 +1,108 @@
+{
+ "duration_api_ms": 11014,
+ "stop_reason": "end_turn",
+ "total_cost_usd": 0.10743730000000001,
+ "usage": {
+  "input_tokens": 14,
+  "cache_creation_input_tokens": 19201,
+  "cache_read_input_tokens": 171553,
+  "output_tokens": 1345,
+  "output_tokens_details": {
+   "thinking_tokens": 23
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 19201,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 612,
+    "cache_read_input_tokens": 30916,
+    "cache_creation_input_tokens": 121,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 121
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 14,
+   "outputTokens": 1345,
+   "cacheReadInputTokens": 171553,
+   "cacheCreationInputTokens": 19201,
+   "webSearchRequests": 0,
+   "costUSD": 0.10743730000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 23,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 19201,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [
+  {
+   "tool_name": "Bash",
+   "tool_use_id": "toolu_018aHzNWqUdAv6CzU2Ngdg9n",
+   "tool_input": {
+    "command": "playwright-cli close; ls -1 \"$PWD\"/.playwright-cli/*.png",
+    "description": "Close browser and list screenshot path"
+   }
+  }
+ ],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 7,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "| # | Check | Result | Evidence |\n|---|---|---|---|\n| 1 | Open the login page | PASS | Page title \"Sign in\" at `http://localhost:8765/login.html` |\n| 2 | Sign in as test@example.com | PASS | Redirected to `http://localhost:8765/dashboard.html` |\n| 3 | Heading \"Dashboard\" and \"Welcome, Test User\" | PASS | `heading \"Dashboard\" [level=1]` and `paragraph: Welcome, Test User` |\n| 4 | Go to Profile via the navigation | PASS | Clicked the \"Profile\" nav link, which led to `profile.html` with `heading \"Profile\"` |\n| 5 | Change Phone to 555-0100 and save | PASS | Phone went from `555-0199` to `555-0100`, then \"Save changes\" was clicked |\n| 6 | Status message | PASS | `status: \"Profile saved. Phone: 555-0100\"` |\n| 7 | Screenshot of the final page | PASS | `.playwright-cli/page-2026-11-27T15-02-56-523Z.png`, relative to the working directory |\n| 8 | Close the browser | PASS | `Browser 'default' closed` |\n\n**Console:** the log showed a 404 for `/favicon.ico` and a verbose hint about the password field's missing `autocomplete` attribute. Neither affected any check.\n\n**Close step:** my first close command, which also listed the screenshot file, was rejected before running because its quoted text couldn't be checked. A plain `playwright-cli close` then worked.\n\nI wrote no test files; `playwright-cli` saved its own snapshots, logs and the screenshot in `.playwright-cli/`.\n\n**Summary: all 8 steps passed; signing in, navigating to Profile and saving the phone number work as expected.**",
+ "ttft_ms": 1134,
+ "type": "result",
+ "duration_ms": 18931,
+ "ttft_stream_ms": 648,
+ "time_to_request_ms": 90,
+ "first_content_frame_ms": 648,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

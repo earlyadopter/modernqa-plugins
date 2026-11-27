@@ -1,0 +1,99 @@
+{
+ "duration_api_ms": 11236,
+ "stop_reason": "end_turn",
+ "total_cost_usd": 0.2653508,
+ "usage": {
+  "input_tokens": 20,
+  "cache_creation_input_tokens": 52681,
+  "cache_read_input_tokens": 427568,
+  "output_tokens": 1183,
+  "output_tokens_details": {
+   "thinking_tokens": 56
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 52681,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 391,
+    "cache_read_input_tokens": 52597,
+    "cache_creation_input_tokens": 84,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 84
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 20,
+   "outputTokens": 1183,
+   "cacheReadInputTokens": 427568,
+   "cacheCreationInputTokens": 52681,
+   "webSearchRequests": 0,
+   "costUSD": 0.2653508,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 56,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 52681,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 13,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "| # | Check | Result |\n|---|---|---|\n| 1 | Open the login page | **PASS** |\n| 2 | Sign in with `test@example.com` / `secret` | **PASS** (landed on `dashboard.html`) |\n| 3 | Heading is \"Dashboard\" and \"Welcome, Test User\" is shown | **PASS** |\n| 4 | Go to Profile through the navigation | **PASS** |\n| 5 | Change Phone to 555-0100 and save | **PASS** (previous value was 555-0199) |\n| 6 | Status reads \"Profile saved. Phone: 555-0100\" | **PASS** (exact match) |\n| 7 | Screenshot of the final page | **PASS** (saved as `profile-final.png`) |\n| 8 | Close the browser | **PASS** |\n\nThe login page logged one console error when it loaded. I didn't open it, so I don't know the cause; it didn't stop any step. I wrote no test files.\n\n**Summary:** All 8 steps passed, with one uninvestigated console error on the login page.",
+ "ttft_ms": 935,
+ "type": "result",
+ "duration_ms": 14923,
+ "ttft_stream_ms": 740,
+ "time_to_request_ms": 43,
+ "first_content_frame_ms": 740,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

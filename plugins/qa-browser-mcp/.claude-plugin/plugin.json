@@ -1,0 +1,8 @@
+{
+  "name": "qa-browser-mcp",
+  "version": "0.1.0",
+  "description": "Opt-in Playwright MCP server (headless, isolated profile) for agents without filesystem access to the Playwright CLI.",
+  "author": { "name": "Yuri Syuganov", "url": "https://modernqacourse.com" },
+  "homepage": "https://github.com/earlyadopter/modernqa-plugins",
+  "license": "Apache-2.0"
+}

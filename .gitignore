@@ -1,0 +1,7 @@
+.DS_Store
+benchmarks/**/tools/
+benchmarks/**/proj_*/
+benchmarks/**/mcp.json
+.playwright-cli/
+.playwright-mcp/
+__pycache__/

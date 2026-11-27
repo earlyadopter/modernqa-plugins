@@ -1,0 +1,10 @@
+Run this browser test against the local site and report PASS/FAIL for each check.
+1. Open http://localhost:8765/login.html
+2. Sign in with email test@example.com and password secret
+3. Verify the page heading is "Dashboard" and the text "Welcome, Test User" is shown
+4. Go to the Profile page via the navigation
+5. Change the Phone field to 555-0100 and save
+6. Verify the status message reads "Profile saved. Phone: 555-0100"
+7. Take a screenshot of the final page
+8. Close the browser
+Do not write test files; drive the browser directly. Finish with a one-line summary.

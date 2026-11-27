@@ -1,0 +1,6 @@
+<!doctype html><html><head><title>Profile</title></head><body><header><nav aria-label="Main"><ul><li><a href="#home">Home</a></li><li><a href="#projects">Projects</a></li><li><a href="#runs">Runs</a></li><li><a href="#reports">Reports</a></li><li><a href="#settings">Settings</a></li><li><a href="#team">Team</a></li><li><a href="#billing">Billing</a></li><li><a href="#help">Help</a></li><li><a href="profile.html">Profile</a></li></ul></nav></header>
+<main><h1>Profile</h1><form id="p" aria-label="Edit profile"><label>Full name <input value="Test User"></label>
+<label>Email <input value="test@example.com"></label><label>Phone <input id="phone" value="555-0199"></label>
+<label>Timezone <select><option>UTC</option><option>Europe/Berlin</option></select></label>
+<label><input type="checkbox"> Email me nightly reports</label><button type="submit">Save changes</button></form>
+<p id="msg" role="status"></p></main><script>document.getElementById('p').onsubmit=e=>{e.preventDefault();msg.textContent='Profile saved. Phone: '+phone.value}</script></body></html>
