@@ -1,0 +1,12 @@
+flow-1 turns= 6 in= 12 cache_w= 12923 cache_r= 139508 out= 1337 total_in= 152443 cost= 0.079 err= False
+  result: ** the one error on the orders page was a 404 for `/favicon.ico`. It didn't affect any check. - **Screenshot** (order detail page): `.playwright-cli/page-2026-11-30T03-50-01-775Z.png`  **Summary:** 5/5 PASS. ORD-0457 is Pia Weber at €570.10, there are 38 refunded orders, and ORD-0321 ships to Porto.
+flow-1 turns= 6 in= 12 cache_w= 19477 cache_r= 157779 out= 1150 total_in= 177268 cost= 0.1052 err= False
+  result: login page logged 1 console error (`.playwright-cli/console-2026-11-30T03-50-10-829Z.log`). I didn't open the log, so I don't know its cause; it didn't stop sign-in or any later check. No test files were written.  **Summary:** all 8 checks passed, with one unexamined console error on the login page.
+flow-2 turns= 6 in= 12 cache_w= 12790 cache_r= 137721 out= 1215 total_in= 150523 cost= 0.0771 err= False
+  result: error was a 404 for `/favicon.ico`, which didn't affect any check.  Final screenshot, taken on the ORD-0321 page: `.playwright-cli/page-2026-11-30T03-50-39-132Z.png`  **Summary:** all 5 checks passed: ORD-0457 is Pia Weber at €570.10, the Refunded filter shows 38 orders, and ORD-0321 ships to Porto.
+flow-2 turns= 7 in= 12 cache_w= 20623 cache_r= 158578 out= 1278 total_in= 179213 cost= 0.1112 err= False
+  result: |  The one console error, on the login page, was a 404 for `/favicon.ico`. It didn't affect any check. I wrote no test files; `playwright-cli` saved its own snapshots, log and screenshot under `.playwright-cli/`.  **Summary:** PASS, all 8 steps succeeded; the only issue seen was the missing favicon.
+flow-3 turns= 6 in= 12 cache_w= 12692 cache_r= 137351 out= 1281 total_in= 150055 cost= 0.0773 err= False
+  result: 404 for `/favicon.ico`. It didn't affect any check. - **Screenshot:** `.playwright-cli/page-2026-11-30T03-51-15-285Z.png` shows the ORD-0321 page. I didn't open it to inspect it.  **Summary:** all 5 checks passed: ORD-0457 is Pia Weber, €570.10; there are 38 refunded orders; ORD-0321 ships to Porto.
+flow-3 turns= 7 in= 12 cache_w= 20620 cache_r= 158599 out= 1316 total_in= 179231 cost= 0.1115 err= False
+  result: a verbose hint that the password input lacks an `autocomplete` attribute.  I didn't reload the page after saving, so this doesn't show that the new phone number persists.  **Summary:** 8/8 PASS. Sign-in, navigation and profile save work on the local site; the only error seen was the missing favicon.

@@ -26,7 +26,9 @@ Configs: `cli` = playwright-cli SKILL.md in `.claude/skills/`, Bash + Read only,
 | CLI skill | 3 | 208,555 | 172,629–208,864 | 7–8 | 0.067–0.101 |
 | MCP, tool search on | 3 | 210,829 | 210,588–240,132 | 15 | 0.088–0.120 |
 | MCP, tool search off | 3 | 480,269 | 480,087–481,137 | 13–14 | 0.102–0.265 |
-| CLI + `qa-browser:browser-test-flow` skill (plugin) | 3 | 129,118 | 128,198–190,768 | 5–7 | 0.067–0.107 |
+| CLI + `browser-test-flow`, uncommitted draft (27 Nov) | 3 | 129,118 | 128,198–190,768 | 5–7 | 0.067–0.107 |
+| CLI + `browser-test-flow` 0.1.0 + large-page rule, no chaining (29 Nov) | 3 | 440,802 | 407,377–443,952 | 15 | 0.138–0.146 |
+| CLI + `browser-test-flow` **0.1.1** (29 Nov) | 3 | 179,213 | 177,268–179,231 | 6–7 | 0.105–0.112 |
 
 All 9 browser runs passed all 8 checks. Raw JSON is in `results/`.
 
@@ -39,7 +41,7 @@ A first set of CLI runs (`results/invalid-skill-denied/`, median 255,646) is **i
 3. **Why: Playwright MCP 0.0.86 is disk-first too.** With the default `--snapshot-mode full`, tool responses carry a *link* to a `.playwright-mcp/page-*.yml` snapshot, not the tree. Probe: `browser_snapshot` on the dashboard returned 371 chars (~92 tokens) and wrote a 14,232-byte YAML file. The "MCP streams the accessibility tree inline on every action" mechanism no longer holds for current Playwright MCP.
 4. Totals are dominated by Claude Code's fixed per-request context (~19k tokens, mostly cache reads), so **turn count drives cost**. The CLI finished in 7–8 turns against MCP's 15, but each CLI turn carried more context (its ~1,940-word SKILL.md plus Bash/Read round trips). The two effects cancelled out.
 
-5. **Skill design moved cost more than transport did.** Adding a short procedural skill (`browser-test-flow`: snapshot → act by ref → re-snapshot → verify → evidence → table) on top of the CLI cut the median to ~129k tokens (−38% vs the bare CLI skill) by reducing turns to 5–7. The 191k run lost two turns to a chained `playwright-cli close; ls …` command that the permission rules rejected; the skill now forbids chaining (that fix is not yet re-measured).
+5. **Skill design moved cost more than transport did.** A first, uncommitted draft of the procedural skill (`browser-test-flow`: snapshot → act by ref → re-snapshot → verify → evidence → table) measured ~129k (5–7 turns). One of its runs lost two turns to a chained `playwright-cli close; ls …` command that the permission rules rejected, so the published 0.1.0 forbade chaining altogether. Re-measured on 29 Nov, that rule turned every fill and click into its own turn: **~441k, 15 turns, 2.1x the bare CLI**. Version 0.1.1 allows `&&` between `playwright-cli` commands (and only those) and adds a large-page rule: **~179k, 6–7 turns, 14% below the bare CLI**. The 129k draft was not preserved, so treat that number as unreproducible. See [`token-2026-11-large`](../token-2026-11-large) for the data-heavy page.
 
 The `flow` config ran from the `qa-browser` plugin (`--plugin-dir plugins/qa-browser`, prompt prefixed with `/qa-browser:browser-test-flow`), with the same allowed tools as `cli`.
 

@@ -25,9 +25,11 @@ Anthropic's official marketplace already has a `playwright` plugin, which is the
 | Playwright MCP, tool search off | ~480k |
 | Playwright MCP, tool search on (default) | ~211k |
 | Playwright CLI skill | ~209k |
-| Playwright CLI + `browser-test-flow` skill | ~129k |
+| Playwright CLI + `browser-test-flow` 0.1.1 | ~179k |
 
-On a current stack, the transport choice mattered less than whether tool search was on and how the skill was written. The fixture is small, so read the limits in the benchmark README before quoting these numbers.
+A second benchmark, [`benchmarks/token-2026-11-large`](benchmarks/token-2026-11-large), repeats the comparison on a 500-row table (169 KB snapshot): CLI ~170k, MCP with tool search ~230k, MCP without ~471k, CLI + `browser-test-flow` 0.1.1 ~151k.
+
+On a current stack, the transport choice mattered less than whether tool search was on and how the skill was written. The CLI's edge appears on data-heavy pages, where the agent pulls single values with `find` and `eval` instead of reading the whole snapshot. Read the limits in each benchmark README before quoting these numbers.
 
 ## Development
 

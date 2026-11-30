@@ -1,0 +1,7 @@
+Run this browser test against the local site and report PASS/FAIL for each check, with the values you read.
+1. Open http://localhost:8766/orders.html
+2. Find order ORD-0457 in the table and report its customer and amount
+3. Set the Status filter to "Refunded" and report the order count shown in the "Showing N orders" message
+4. Set the Status filter back to "All", open order ORD-0321 via its link, verify the heading is "Order ORD-0321", and report its shipping city
+5. Close the browser
+Do not write test files; drive the browser directly. Finish with a one-line summary.

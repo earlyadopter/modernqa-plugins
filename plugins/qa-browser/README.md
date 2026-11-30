@@ -38,4 +38,4 @@ The guard is a safety net, not a sandbox. It checks URLs in `playwright-cli` com
 /qa-browser:browser-test-flow Sign in at http://localhost:3000/login as test@example.com / secret, open Settings, verify the heading "Settings"
 ```
 
-On our 8-step benchmark flow (n=3), this skill finished in 5–7 turns and a median of ~129k input tokens, against 7–8 turns and ~209k for the bare CLI skill. Details are in [`benchmarks/`](../../benchmarks/token-2026-11/).
+In our benchmarks (n=3, version 0.1.1), this skill finished an 8-step flow in 6–7 turns at a median of ~179k input tokens, against ~209k for the bare CLI skill, and a 500-row-table check in 6 turns at ~151k, against ~170k. Version 0.1.0, which forbade chaining commands, cost 2.1x and 1.9x the bare CLI on the same tasks. Details: [`token-2026-11`](../../benchmarks/token-2026-11/), [`token-2026-11-large`](../../benchmarks/token-2026-11-large/).

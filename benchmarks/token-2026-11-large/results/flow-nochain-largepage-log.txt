@@ -1,0 +1,12 @@
+flow-1 turns= 14 in= 24 cache_w= 13482 cache_r= 290764 out= 1831 total_in= 304270 cost= 0.1014 err= False
+  result: ed" |  - **Console:** there was one error, a 404 for `/favicon.ico`. It didn't affect any check. - **Screenshot:** `.playwright-cli/page-2026-11-30T03-46-37-696Z.png` (order ORD-0321 page).  **Summary:** 5/5 PASS: ORD-0457 is Pia Weber, €570.10; there are 38 refunded orders; ORD-0321 ships to Porto.
+flow-1 turns= 15 in= 30 cache_w= 20381 cache_r= 420391 out= 1893 total_in= 440802 cost= 0.1426 err= False
+  result: s a 404 for `/favicon.ico`, which didn't affect any check. There was also a verbose-level note that the password input lacks an `autocomplete` attribute.  **Summary:** 8/8 PASS: sign-in, dashboard, profile phone update and confirmation message all behaved as expected, and no test files were written.
+flow-2 turns= 14 in= 24 cache_w= 13540 cache_r= 291255 out= 1990 total_in= 304819 cost= 0.1032 err= False
+  result: 't affect any check. - **Screenshot:** `.playwright-cli/page-2026-11-30T03-47-27-197Z.png`, showing the ORD-0321 page (I didn't open the image). - **Test files:** I wrote none.  **Summary:** 5/5 PASS: ORD-0457 is Pia Weber at €570.10, the Refunded filter shows 38 orders, and ORD-0321 ships to Porto.
+flow-2 turns= 15 in= 28 cache_w= 20389 cache_r= 386960 out= 1814 total_in= 407377 cost= 0.1384 err= False
+  result: tured, not visually inspected) | | 8 | Close browser | PASS | `Browser 'default' closed` |  The one console error was a 404 for `/favicon.ico` on the login page, which didn't affect any check.  **Summary:** 8/8 PASS: sign-in, dashboard, profile phone update and saved message all behaved as expected.
+flow-3 turns= 14 in= 24 cache_w= 13401 cache_r= 290080 out= 1803 total_in= 303505 cost= 0.1007 err= False
+  result: Console:** one error, a 404 for `/favicon.ico`. It didn't affect any check. - **Screenshot** (order ORD-0321 page): `.playwright-cli/page-2026-11-30T03-48-15-915Z.png` - **Test files:** I wrote none.  **Summary:** 5/5 PASS: ORD-0457 is Pia Weber, €570.10; 38 refunded orders; ORD-0321 ships to Porto.
+flow-3 turns= 15 in= 30 cache_w= 21175 cache_r= 422747 out= 1934 total_in= 443952 cost= 0.1464 err= False
+  result: e` attribute. Neither affected any check.  I didn't write any test files. `playwright-cli` saved its usual snapshot, log and screenshot files under `.playwright-cli/`.  **Summary:** 8/8 PASS. Sign-in, dashboard, navigation and the profile phone update all worked, with only a missing favicon to note.

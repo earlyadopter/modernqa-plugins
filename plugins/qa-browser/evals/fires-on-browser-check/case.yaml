@@ -1,0 +1,19 @@
+schema_version: "1.1"
+name: fires-on-browser-check
+description: A request to smoke-test a web flow selects the browser-test-flow skill.
+tags: [selection]
+runs: 3
+execution:
+  max_turns: 3
+  timeout_seconds: 120
+  allowed_tools: [Skill]
+  prompt: >-
+    Smoke-test sign-in on our staging app: open http://localhost:8765/login.html,
+    sign in as test@example.com with password secret, and verify the heading
+    "Dashboard" appears. Report PASS or FAIL for each check.
+graders:
+  - name: flow-skill-selected
+    type: tool_used
+    tool: Skill
+    input_match: 'browser-test-flow'
+    arm: both
